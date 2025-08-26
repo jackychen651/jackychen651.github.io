@@ -26,7 +26,7 @@ $$\|A\|_{\infty}=\max_{1\leq i\leq m} \sum_{j=1}^n|a_{ij}|$$
 
 ### 核范数
 
-\\[ \|A\|_{*}=\sum_{i=1}^r\sigma_i \\]
+$$ \|A\|_{*}=\sum_{i=1}^r\sigma_i $$
 
 \\(\sigma_i\\)为\\(A\\)的所有非零奇异值，\\( r=\text{rank} (A)\\).
 
@@ -59,7 +59,7 @@ $$\text{conv} \mathcal{S} = \bigcap_{C\supseteq S, C\text{ is convex}}C$$
 
 **超平面**：形如\\( \left\{x\vert a^Tx=b, a\neq \textbf{0}\right\} \\)的集合.
 
-**半空间**：形如\\( \{x\vert a^Tx\leq b, a\neq \textbf{0}\} \\)的集合.
+**半空间**：形如\\( \\{x\vert a^Tx\leq b, a\neq \textbf{0}\\} \\)的集合.
 
 **多面体**：形如\\( \{x\vert Ax\leq b, Cx=d,A\in \mathbb{R}^{m\times n} , C\in \mathbb{R}^{p\times n}\}\\)的集合.
 
